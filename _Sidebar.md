@@ -7,3 +7,4 @@
 - [Data & memory](Data-and-Memory)
 - [The printer](Printer)
 - [Operations](Operations)
+- [Homelab Hub (web UI)](Hub)
