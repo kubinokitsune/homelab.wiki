@@ -8,3 +8,4 @@
 - [The printer](Printer)
 - [Operations](Operations)
 - [Homelab Hub (web UI)](Hub)
+- [Development history](History)

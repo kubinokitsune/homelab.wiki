@@ -54,6 +54,18 @@ Full detail: **[Architecture](Architecture)**
 
 ---
 
+## The web hub
+
+![Homelab Hub: server stats, today's calendar, fleet status and live activity](https://raw.githubusercontent.com/kubinokitsune/homelab/main/docs/images/hub-overview.png)
+
+A private web interface to the whole fleet — dashboard, chat with any agent, a
+drag-and-drop calendar, a printer panel with the live camera, a server panel,
+and live alerts — reachable only from my own devices over Tailscale.
+How it works: **[Hub](Hub)** · how all of this came to be,
+stage by stage: **[History](History)**
+
+---
+
 ## The agent fleet
 
 | Agent | Domain | Repo |
@@ -100,7 +112,8 @@ Per-agent detail, with every command: **[Agents](Agents)**
 | [Data-and-Memory](Data-and-Memory) | Obsidian vault, Qdrant, Ollama, RAG, and the anti-hallucination rules |
 | [Printer](Printer) | Klipper stack, Mason's vision + ML failure detection |
 | [Operations](Operations) | Deploy, backup, monitoring, security, remote access |
-| [Hub](Hub) | The web UI — one bridge in the base class, tailnet-only access, server-enforced confirmations, the calendar |
+| [Hub](Hub) | The web UI — one bridge in the base class, tailnet-only access, server-enforced confirmations, the calendar, printer and server panels |
+| [History](History) | How it was built — from a chemistry calculator in May to this, stage by stage, with what each stage taught |
 
 ## Dashboards
 
